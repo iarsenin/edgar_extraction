@@ -15,7 +15,8 @@ edgar_eval/
 ├── scripts/
 │   ├── test1_raw_sec_api.py          # raw data.sec.gov XBRL APIs
 │   ├── test2_edgartools_sections.py  # parse 10 real 2025 10-Ks, token reduction
-│   └── test3_section_extraction.py   # Risk Factors / MD&A extraction + failure probes
+│   ├── test3_section_extraction.py   # Risk Factors / MD&A extraction + failure probes
+│   └── test4_10q_quarterly.py        # same approach on 16 real 10-Qs (quarterly)
 └── results/
     ├── test1_raw_sec_api.json
     ├── test2_edgartools_sections.json

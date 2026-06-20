@@ -56,15 +56,26 @@ def financial_facts_asof(ticker_or_cik: str, as_of: str, concepts: Optional[list
 # ----------------------------------------------------------------------------- #
 # 2. NARRATIVE SECTIONS  (text, point-in-time)
 # ----------------------------------------------------------------------------- #
-# section ids returned by edgartools: part_i_item_1a (Risk Factors),
-# part_ii_item_7 (MD&A), part_i_item_1 (Business). See RECOMMENDATION.md.
+# section ids returned by edgartools differ by form (verified in Test 3 / Test 5):
+#   10-K: part_i_item_1 (Business), part_i_item_1a (Risk Factors),
+#         part_ii_item_7 (MD&A),    part_ii_item_8 (Financial statements)
+#   10-Q: part_i_item_1 (Financials), part_i_item_2 (MD&A)
+#         (10-Q risk factors are pointers -> carry the latest 10-K's forward)
+DEFAULT_SECTIONS = {
+    "10-K": ("part_i_item_1a", "part_ii_item_7"),
+    "10-Q": ("part_i_item_2",),
+}
+
 def narrative_sections_asof(ticker_or_cik: str, as_of: str,
-                            sections=("part_i_item_1a", "part_ii_item_7"),
-                            form: str = "10-K", lookback_days: int = 400):
+                            sections=None, form: str = "10-K", lookback_days: int = 400):
     """Return clean text for the requested sections of the latest `form` filed
-    on or before `as_of`. Handles the 'incorporated by reference' case: if a
-    section is < 1 KB it is almost certainly a pointer to an exhibit, not content.
+    on or before `as_of`. If `sections` is None, sensible defaults are chosen for
+    the form (see DEFAULT_SECTIONS). Handles 'incorporated by reference': a
+    section < 1 KB is flagged as a pointer rather than content. For 10-Q risk
+    factors, prefer carrying forward the latest 10-K via this same function.
     """
+    if sections is None:
+        sections = DEFAULT_SECTIONS.get(form, ("part_i_item_1a", "part_ii_item_7"))
     start = (dt.date.fromisoformat(as_of) - dt.timedelta(days=lookback_days)).isoformat()
     co = Company(ticker_or_cik)
     filings = co.get_filings(form=form, filing_date=(start, as_of))

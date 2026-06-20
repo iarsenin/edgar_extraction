@@ -103,6 +103,25 @@ A single Risk Factors section is **~8K–34K tokens — roughly 2–5% of the ra
 ### Test 4 — Don't get numbers from the HTML parser
 Parsing IBM's inline-XBRL primary doc through the HTML engine returned **0 XBRL facts** (`doc.xbrl_facts`). Confirms the split: the HTML parser is for narrative; numbers come from the XBRL data API (Test 1) / edgartools' `Financials`. Reinforces recommendation #1.
 
+### Test 5 — Quarterly filings (10-Q)
+`scripts/test4_10q_quarterly.py`, result `results/test4_10q_quarterly.json`
+
+Re-ran the parser + section extraction on **16 real 2025 10-Qs** (AAPL, IBM, KO, JNJ, NVDA, MSFT, TSLA, NFLX, JPM, GS, XOM, UNP, BA, PG, HUBS, GBDC). The approach works, with quarterly-specific section ids:
+
+- **Clean text:** 16/16 parsed, raw→clean reduction **7–29×** (same magnitude as 10-K).
+- **MD&A is `part_i_item_2`** in a 10-Q (not `part_ii_item_7`). Extracted substantively on **15/16** — 5K–149K tokens. The one miss (Boeing) is the same occasional boundary-miss class as Citi/WFC in Test 3; note that even a naive regex fallback struggles on BA because the TOC repeats "Item 2", so production code should take the *last* occurrence.
+- **Risk Factors in 10-Qs are intentionally thin.** The detector does not surface a Part II Item 1A section, and that is mostly correct: quarterly Item 1A is almost always a pointer, e.g. KO's reads *"…'Item 1A. Risk Factors' in our Annual Report on Form 10-K… which could materially affect our business."* **Takeaway for the pipeline: don't mine 10-Qs for risk factors — carry forward the most recent 10-K's risk factors (point-in-time), and use the 10-Q for MD&A tone updates + fresh quarterly financials.**
+- **Financials:** the XBRL data API serves quarterly facts the same way — records carry `fp` = `Q1/Q2/Q3` and the `frames` endpoint takes quarterly periods (e.g. `CY2024Q1`). No change needed.
+
+Section-id summary:
+
+| Concept | 10-K id | 10-Q id |
+|---|---|---|
+| Business | `part_i_item_1` | — |
+| Risk Factors | `part_i_item_1a` | (use latest 10-K) |
+| MD&A | `part_ii_item_7` | `part_i_item_2` |
+| Financial statements | `part_ii_item_8` | `part_i_item_1` |
+
 ### Capability check (real signatures, not docs)
 `edgartools` natively supports the two things this project lives or dies on:
 
@@ -117,7 +136,7 @@ Parsing IBM's inline-XBRL primary doc through the HTML engine returned **0 XBRL 
 |---|---|
 | Ingestion `[train_start, rebalance_date]` | `Company.get_filings(form=…, filing_date=(train_start, rebalance_date))` — date bound *is* the look-ahead guard |
 | Extraction (numbers) | XBRL API / `Company.get_facts()`, then drop `filed > rebalance_date` |
-| Extraction (narrative) | `parse_html` → `get_sec_section('part_i_item_1a' / 'part_ii_item_7')`; ship one section to the LLM |
+| Extraction (narrative) | `parse_html` → `get_sec_section(...)`; ship one section to the LLM. 10-K: Risk Factors `part_i_item_1a`, MD&A `part_ii_item_7`. 10-Q: MD&A `part_i_item_2` (carry 10-K risk factors forward) |
 | Extraction (insider) | `get_insider_transaction_filings(form=4, filing_date=…)` |
 | Features (z-scores) | numbers straight from XBRL; narrative tone/sentiment scored per-section by the LLM |
 
@@ -135,7 +154,8 @@ A copy-paste starting point with the point-in-time gating already wired in is in
 ## Caveats to carry into implementation
 1. **Tag instability** — map synonym XBRL tags per concept (Test 1).
 2. **Incorporation by reference** — Item 7/8 may be a pointer to an exhibit; detect and follow (Test 3 †).
-3. **Section-detection gaps** — keep a regex-on-clean-text fallback for 0-section filings (Test 3 ✗).
+3. **Section-detection gaps** — keep a regex-on-clean-text fallback for 0-section filings (Test 3 ✗) and the occasional empty section (Boeing 10-Q, Test 5); when regex-falling-back, match the *last* item occurrence to skip the table of contents.
+6. **Quarterly vs annual** — 10-Q uses different section ids (MD&A = `part_i_item_2`); 10-Q risk factors are pointers, so carry the latest 10-K's forward (Test 5).
 4. **SEC etiquette** — set a real `User-Agent` (edgartools `set_identity`) and respect 10 req/s.
 5. **Sandbox note** — these scripts need `*.sec.gov` egress; they won't run in a network-restricted CI without it.
 

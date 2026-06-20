@@ -1,0 +1,406 @@
+{
+  "n_10q": 16,
+  "mdna_extracted_ok": 15,
+  "risk_extracted_ok": 0,
+  "rows": [
+    {
+      "ticker": "aapl",
+      "raw_tokens": 222012,
+      "clean_tokens": 24842,
+      "reduction_x": 8.9,
+      "n_sections": 6,
+      "sample_sections": [
+        "part_i_item_1",
+        "part_i_item_3",
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6",
+        "part_i_item_2"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 4931,
+        "chars": 19723,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "ibm",
+      "raw_tokens": 954262,
+      "clean_tokens": 95065,
+      "reduction_x": 10.0,
+      "n_sections": 6,
+      "sample_sections": [
+        "part_i_item_1",
+        "part_i_item_2",
+        "part_i_item_8",
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 25159,
+        "chars": 100637,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "ko",
+      "raw_tokens": 528416,
+      "clean_tokens": 73108,
+      "reduction_x": 7.2,
+      "n_sections": 8,
+      "sample_sections": [
+        "part_i_item_3",
+        "part_i_item_4",
+        "part_i_item_1",
+        "part_ii_item_5",
+        "part_ii_item_6",
+        "part_ii_signatures",
+        "part_i_item_8",
+        "part_i_item_2"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 19354,
+        "chars": 77417,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "jnj",
+      "raw_tokens": 693396,
+      "clean_tokens": 67852,
+      "reduction_x": 10.2,
+      "n_sections": 8,
+      "sample_sections": [
+        "part_i_item_2",
+        "part_i_item_3",
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6",
+        "part_ii_signatures",
+        "part_i_item_1",
+        "part_i_item_8"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 12138,
+        "chars": 48554,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "nvda",
+      "raw_tokens": 337356,
+      "clean_tokens": 47078,
+      "reduction_x": 7.2,
+      "n_sections": 6,
+      "sample_sections": [
+        "part_i_item_3",
+        "part_i_item_4",
+        "part_i_item_1",
+        "part_ii_item_5",
+        "part_ii_item_6",
+        "part_i_item_2"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 8178,
+        "chars": 32711,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "msft",
+      "raw_tokens": 1748860,
+      "clean_tokens": 61196,
+      "reduction_x": 28.6,
+      "n_sections": 7,
+      "sample_sections": [
+        "part_i_item_1",
+        "part_i_item_2",
+        "part_i_item_3",
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6",
+        "part_i_item_8"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 13798,
+        "chars": 55193,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "tsla",
+      "raw_tokens": 379613,
+      "clean_tokens": 42765,
+      "reduction_x": 8.9,
+      "n_sections": 8,
+      "sample_sections": [
+        "part_i_item_3",
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6",
+        "part_ii_signatures",
+        "part_i_item_1",
+        "part_i_item_8",
+        "part_i_item_2"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 8790,
+        "chars": 35159,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "nflx",
+      "raw_tokens": 423899,
+      "clean_tokens": 49895,
+      "reduction_x": 8.5,
+      "n_sections": 8,
+      "sample_sections": [
+        "part_i_item_1",
+        "part_i_item_3",
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6",
+        "part_ii_signatures",
+        "part_i_item_8",
+        "part_i_item_2"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 9102,
+        "chars": 36410,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "jpm",
+      "raw_tokens": 2856684,
+      "clean_tokens": 176011,
+      "reduction_x": 16.2,
+      "n_sections": 7,
+      "sample_sections": [
+        "part_i_item_1",
+        "part_i_item_8",
+        "part_i_item_2",
+        "part_i_item_3",
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 148746,
+        "chars": 594982,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "gs",
+      "raw_tokens": 2328804,
+      "clean_tokens": 261458,
+      "reduction_x": 8.9,
+      "n_sections": 6,
+      "sample_sections": [
+        "part_i_item_2",
+        "part_i_item_3",
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6",
+        "part_i_item_1"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 80572,
+        "chars": 322286,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "xom",
+      "raw_tokens": 495782,
+      "clean_tokens": 68416,
+      "reduction_x": 7.2,
+      "n_sections": 6,
+      "sample_sections": [
+        "part_i_item_1",
+        "part_i_item_2",
+        "part_i_item_3",
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 23302,
+        "chars": 93208,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "unp",
+      "raw_tokens": 344341,
+      "clean_tokens": 38094,
+      "reduction_x": 9.0,
+      "n_sections": 8,
+      "sample_sections": [
+        "part_i_item_2",
+        "part_i_item_3",
+        "part_i_item_1",
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6",
+        "part_ii_signatures",
+        "part_i_item_8"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 10748,
+        "chars": 42994,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "ba",
+      "raw_tokens": 515763,
+      "clean_tokens": 61884,
+      "reduction_x": 8.3,
+      "n_sections": 6,
+      "sample_sections": [
+        "part_i_item_2",
+        "part_i_item_1",
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6",
+        "part_i_item_3"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 1,
+        "chars": 0,
+        "incorporated_by_reference": true
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "pg",
+      "raw_tokens": 348376,
+      "clean_tokens": 47936,
+      "reduction_x": 7.3,
+      "n_sections": 7,
+      "sample_sections": [
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6",
+        "part_i_item_1",
+        "part_i_item_8",
+        "part_i_item_2",
+        "part_i_item_3"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 17524,
+        "chars": 70098,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "hubs",
+      "raw_tokens": 920538,
+      "clean_tokens": 80963,
+      "reduction_x": 11.4,
+      "n_sections": 8,
+      "sample_sections": [
+        "part_i_item_1",
+        "part_i_item_2",
+        "part_i_item_3",
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6",
+        "part_i_item_8",
+        "part_ii_signatures"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 14548,
+        "chars": 58194,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "gbdc",
+      "raw_tokens": 5683023,
+      "clean_tokens": 196469,
+      "reduction_x": 28.9,
+      "n_sections": 6,
+      "sample_sections": [
+        "part_i_item_2",
+        "part_i_item_3",
+        "part_i_item_4",
+        "part_ii_item_5",
+        "part_ii_item_6",
+        "part_i_item_1"
+      ],
+      "mdna": {
+        "id": "part_i_item_2",
+        "tokens": 28228,
+        "chars": 112913,
+        "incorporated_by_reference": false
+      },
+      "risk_factors": {
+        "available": false
+      }
+    }
+  ]
+}
