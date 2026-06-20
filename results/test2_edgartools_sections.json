@@ -1,0 +1,210 @@
+{
+  "encoding": "cl100k_base (tiktoken)",
+  "n_filings": 10,
+  "avg_raw_tokens": 1313258,
+  "avg_clean_tokens": 129168,
+  "rows": [
+    {
+      "ticker": "ibm",
+      "file": "ibm-10-k-2025-02-25.html",
+      "raw_kb": 1143.6,
+      "raw_tokens": 292751,
+      "parse_secs": 0.19,
+      "clean_text_tokens": 34225,
+      "text_reduction_x": 8.6,
+      "n_sec_sections": 24,
+      "sample_sections": [
+        "part_i_item_1",
+        "part_i_item_1a",
+        "part_i_item_1b",
+        "part_i_item_1c",
+        "part_i_item_2",
+        "part_i_item_3",
+        "part_i_item_4",
+        "part_ii_item_5"
+      ],
+      "Item 1A": null,
+      "Item 7": null
+    },
+    {
+      "ticker": "wfc",
+      "file": "wfc-10-k-2025-02-25.html",
+      "raw_kb": 1515.7,
+      "raw_tokens": 388020,
+      "parse_secs": 0.23,
+      "clean_text_tokens": 32387,
+      "text_reduction_x": 12.0,
+      "n_sec_sections": 0,
+      "sample_sections": [],
+      "Item 1A": null,
+      "Item 7": null
+    },
+    {
+      "ticker": "ko",
+      "file": "ko-10-k-2025-02-20.html",
+      "raw_kb": 3838.8,
+      "raw_tokens": 982727,
+      "parse_secs": 1.05,
+      "clean_text_tokens": 171740,
+      "text_reduction_x": 5.7,
+      "n_sec_sections": 24,
+      "sample_sections": [
+        "part_ii_item_7a",
+        "part_ii_item_8",
+        "part_i_item_1",
+        "part_i_item_1a",
+        "part_ii_item_9",
+        "part_ii_item_9a",
+        "part_i_item_1b",
+        "part_ii_item_9b"
+      ],
+      "Item 1A": null,
+      "Item 7": null
+    },
+    {
+      "ticker": "jnj",
+      "file": "jnj-10-k-2025-02-13.html",
+      "raw_kb": 3576.5,
+      "raw_tokens": 915580,
+      "parse_secs": 1.04,
+      "clean_text_tokens": 128124,
+      "text_reduction_x": 7.1,
+      "n_sec_sections": 23,
+      "sample_sections": [
+        "part_ii_item_7a",
+        "part_ii_item_8",
+        "part_i_item_1",
+        "part_ii_item_9",
+        "part_ii_item_9a",
+        "part_ii_item_9b",
+        "part_ii_item_9c",
+        "part_iii_item_10"
+      ],
+      "Item 1A": null,
+      "Item 7": null
+    },
+    {
+      "ticker": "nvda",
+      "file": "nvda-10-k-2025-02-26.html",
+      "raw_kb": 2019.1,
+      "raw_tokens": 516880,
+      "parse_secs": 0.68,
+      "clean_text_tokens": 105785,
+      "text_reduction_x": 4.9,
+      "n_sec_sections": 24,
+      "sample_sections": [
+        "part_i_item_1",
+        "part_i_item_1a",
+        "part_iv_item_16",
+        "part_i_item_1b",
+        "part_iv_signatures",
+        "part_i_item_1c",
+        "part_i_item_2",
+        "part_i_item_3"
+      ],
+      "Item 1A": null,
+      "Item 7": null
+    },
+    {
+      "ticker": "googl",
+      "file": "googl-10-k-2025-02-05.html",
+      "raw_kb": 2469.1,
+      "raw_tokens": 632086,
+      "parse_secs": 0.94,
+      "clean_text_tokens": 113065,
+      "text_reduction_x": 5.6,
+      "n_sec_sections": 24,
+      "sample_sections": [
+        "part_i_item_1",
+        "part_ii_item_7a",
+        "part_ii_item_8",
+        "part_ii_item_9",
+        "part_ii_item_9a",
+        "part_ii_item_9b",
+        "part_ii_item_9c",
+        "part_iii_item_10"
+      ],
+      "Item 1A": null,
+      "Item 7": null
+    },
+    {
+      "ticker": "xom",
+      "file": "xom-10-k-2025-02-19.html",
+      "raw_kb": 5840.7,
+      "raw_tokens": 1495225,
+      "parse_secs": 1.79,
+      "clean_text_tokens": 210837,
+      "text_reduction_x": 7.1,
+      "n_sec_sections": 22,
+      "sample_sections": [
+        "part_iii_item_10",
+        "part_iii_item_11",
+        "part_iii_item_12",
+        "part_iii_item_13",
+        "part_iii_item_14",
+        "part_iv_item_15",
+        "part_iv_item_16",
+        "part_i_item_1"
+      ],
+      "Item 1A": null,
+      "Item 7": null
+    },
+    {
+      "ticker": "jpm",
+      "file": "jpm-10-k-2025-02-14.html",
+      "raw_kb": 12548.0,
+      "raw_tokens": 3212295,
+      "parse_secs": 1.71,
+      "clean_text_tokens": 200679,
+      "text_reduction_x": 16.0,
+      "n_sec_sections": 21,
+      "sample_sections": [
+        "part_iii_item_14",
+        "part_iv_item_15",
+        "part_i_item_1",
+        "part_i_item_1a",
+        "part_i_item_1b",
+        "part_i_item_2",
+        "part_i_item_3",
+        "part_i_item_4"
+      ],
+      "Item 1A": null,
+      "Item 7": null
+    },
+    {
+      "ticker": "c",
+      "file": "c-10-k-2025-02-21.html",
+      "raw_kb": 16295.3,
+      "raw_tokens": 4171588,
+      "parse_secs": 1.66,
+      "clean_text_tokens": 207512,
+      "text_reduction_x": 20.1,
+      "n_sec_sections": 0,
+      "sample_sections": [],
+      "Item 1A": null,
+      "Item 7": null
+    },
+    {
+      "ticker": "unp",
+      "file": "unp-10-k-2025-02-07.html",
+      "raw_kb": 2052.5,
+      "raw_tokens": 525432,
+      "parse_secs": 0.58,
+      "clean_text_tokens": 87323,
+      "text_reduction_x": 6.0,
+      "n_sec_sections": 24,
+      "sample_sections": [
+        "part_ii_item_9",
+        "part_ii_item_9a",
+        "part_ii_item_9b",
+        "part_ii_item_9c",
+        "part_iii_item_10",
+        "part_iii_item_11",
+        "part_i_item_1",
+        "part_iii_item_12"
+      ],
+      "Item 1A": null,
+      "Item 7": null
+    }
+  ]
+}

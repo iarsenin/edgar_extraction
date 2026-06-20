@@ -1,0 +1,35 @@
+{
+  "note": "Captured via the platform fetcher because the eval sandbox firewalls *.sec.gov. These are real responses from data.sec.gov / www.sec.gov on 2026-06-20.",
+  "companyconcept_Revenues_AAPL": {
+    "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/Revenues.json",
+    "content_type": "application/json",
+    "has_filed_field": true,
+    "has_accn_field": true,
+    "has_frame_field": true,
+    "point_in_time_ready": true,
+    "sample_record": {"start":"2016-09-25","end":"2017-09-30","val":229234000000,"accn":"0000320193-18-000145","fy":2018,"fp":"FY","form":"10-K","filed":"2018-11-05","frame":"CY2017"},
+    "gotcha": "Apple's us-gaap:Revenues tag only appears in filings through FY2018; later years use RevenueFromContractWithCustomerExcludingAssessedTax. XBRL tags are not stable across time/company -> map synonym tags per concept."
+  },
+  "frames_cross_sectional": {
+    "url": "https://data.sec.gov/api/xbrl/frames/us-gaap/Assets/USD/CY2023Q4I.json",
+    "content_type": "application/json",
+    "shape": "one fact per reporting company for the period (cross-sectional in a single request)",
+    "fields_per_record": ["accn","cik","entityName","loc","start","end","val"],
+    "verified": true
+  },
+  "filing_manifest_AAPL_FY2025_10K": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/index.json",
+    "accession": "0000320193-25-000079",
+    "filed": "2025-10-31",
+    "full_submission_txt": "~9 MB",
+    "primary_doc_aapl-20250927.htm_bytes": 1520208,
+    "xbrl_instance_htm.xml_bytes": 1416841,
+    "metalinks_json_bytes": 1118884,
+    "financial_statements": "R1.htm..R70.htm, 4-134 KB each (pre-rendered statements)"
+  },
+  "R4_income_statement_via_fetch": {
+    "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/R4.htm",
+    "rendered_as": "clean markdown table",
+    "ground_truth_check": {"FY2025_net_income_millions": 112010, "FY2024": 93736, "FY2023": 96995}
+  }
+}

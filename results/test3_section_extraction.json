@@ -1,0 +1,174 @@
+{
+  "rows": [
+    {
+      "ticker": "ibm",
+      "raw_tokens": 292751,
+      "n_sections": 24,
+      "risk_factors": {
+        "tokens": 9111,
+        "chars": 36443,
+        "pct_of_raw_pct": 3.11
+      },
+      "mdna": {
+        "tokens": 53,
+        "chars": 212,
+        "pct_of_raw_pct": 0.02
+      }
+    },
+    {
+      "ticker": "wfc",
+      "raw_tokens": 388020,
+      "n_sections": 0,
+      "risk_factors": {
+        "available": false
+      },
+      "mdna": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "ko",
+      "raw_tokens": 982727,
+      "n_sections": 24,
+      "risk_factors": {
+        "tokens": 22721,
+        "chars": 90883,
+        "pct_of_raw_pct": 2.31
+      },
+      "mdna": {
+        "tokens": 28705,
+        "chars": 114821,
+        "pct_of_raw_pct": 2.92
+      }
+    },
+    {
+      "ticker": "jnj",
+      "raw_tokens": 915580,
+      "n_sections": 23,
+      "risk_factors": {
+        "tokens": 10340,
+        "chars": 41358,
+        "pct_of_raw_pct": 1.13
+      },
+      "mdna": {
+        "tokens": 16875,
+        "chars": 67501,
+        "pct_of_raw_pct": 1.84
+      }
+    },
+    {
+      "ticker": "nvda",
+      "raw_tokens": 516880,
+      "n_sections": 24,
+      "risk_factors": {
+        "tokens": 27699,
+        "chars": 110796,
+        "pct_of_raw_pct": 5.36
+      },
+      "mdna": {
+        "tokens": 9448,
+        "chars": 37790,
+        "pct_of_raw_pct": 1.83
+      }
+    },
+    {
+      "ticker": "googl",
+      "raw_tokens": 632086,
+      "n_sections": 24,
+      "risk_factors": {
+        "tokens": 20858,
+        "chars": 83432,
+        "pct_of_raw_pct": 3.3
+      },
+      "mdna": {
+        "tokens": 14512,
+        "chars": 58046,
+        "pct_of_raw_pct": 2.3
+      }
+    },
+    {
+      "ticker": "xom",
+      "raw_tokens": 1495225,
+      "n_sections": 22,
+      "risk_factors": {
+        "tokens": 8089,
+        "chars": 32356,
+        "pct_of_raw_pct": 0.54
+      },
+      "mdna": {
+        "tokens": 66,
+        "chars": 265,
+        "pct_of_raw_pct": 0.0
+      }
+    },
+    {
+      "ticker": "jpm",
+      "raw_tokens": 3212295,
+      "n_sections": 21,
+      "risk_factors": {
+        "tokens": 34133,
+        "chars": 136533,
+        "pct_of_raw_pct": 1.06
+      },
+      "mdna": {
+        "tokens": 99,
+        "chars": 396,
+        "pct_of_raw_pct": 0.0
+      }
+    },
+    {
+      "ticker": "c",
+      "raw_tokens": 4171588,
+      "n_sections": 0,
+      "risk_factors": {
+        "available": false
+      },
+      "mdna": {
+        "available": false
+      }
+    },
+    {
+      "ticker": "unp",
+      "raw_tokens": 525432,
+      "n_sections": 24,
+      "risk_factors": {
+        "tokens": 8226,
+        "chars": 32906,
+        "pct_of_raw_pct": 1.57
+      },
+      "mdna": {
+        "tokens": 14170,
+        "chars": 56680,
+        "pct_of_raw_pct": 2.7
+      }
+    }
+  ],
+  "zero_section_probe": {
+    "wfc": {
+      "n_headings": 53,
+      "first_headings": [
+        "Washington, D.C. 20549",
+        "Form 10-K",
+        "Annual Report Pursuant to Section 13 or 15(d) of the Securit",
+        "For the fiscal year ended December 31, 2024 001-2979",
+        "WELLS FARGO & COMPANY",
+        "420 Montgomery Street San Francisco California 94104",
+        "Registrant\u2019s telephone number, including area code:",
+        "Securities registered pursuant to Section 12(b) of the Act:",
+        "Securities registered pursuant to Section 12(g) of the Act:",
+        "Dividend Equalization Preferred Shares, no par value",
+        "\u00fe",
+        "Non-accelerated filer",
+        "\u2610",
+        "PART I.",
+        "Pay for performance"
+      ],
+      "clean_text_tokens": 32387
+    },
+    "c": {
+      "n_headings": 0,
+      "first_headings": [],
+      "clean_text_tokens": 207512
+    }
+  }
+}
